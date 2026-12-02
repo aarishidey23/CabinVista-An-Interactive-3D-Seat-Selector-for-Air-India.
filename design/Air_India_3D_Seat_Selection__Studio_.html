@@ -1,0 +1,1467 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Air India · A320neo — Choose your seat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="72475bac992a67c8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C59B27',
+        'gold-tint': '#F5E6B8',
+        'crimson-brand': '#9E1B32',
+        'light-primary': '#7B001F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E1B32',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#775A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FECE57',
+        'light-on-secondary-container': '#3E2E00',
+        'light-tertiary': '#00423C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005C53',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F2',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F2',
+        'light-surface-dim': '#DDDAD3',
+        'light-surface-bright': '#FDF9F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EC',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#EBE8E1',
+        'light-surface-container-highest': '#E6E2DB',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#FDDADA',
+        'light-on-surface-variant': '#594141',
+        'light-outline': '#8C7071',
+        'light-outline-variant': '#E0BFBF',
+        'light-inverse-surface': '#31302C',
+        'light-inverse-on-surface': '#F4F0E9',
+        'light-inverse-primary': '#FFB3B5',
+        'dark-primary': '#FFB3B5',
+        'dark-on-primary': '#680019',
+        'dark-primary-container': '#9E1B32',
+        'dark-on-primary-container': '#FFB0B3',
+        'dark-secondary': '#EEC14B',
+        'dark-on-secondary': '#3E2E00',
+        'dark-secondary-container': '#B38B14',
+        'dark-on-secondary-container': '#251A00',
+        'dark-tertiary': '#8CD4C8',
+        'dark-on-tertiary': '#003731',
+        'dark-tertiary-container': '#005C53',
+        'dark-on-tertiary-container': '#8AD2C6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DB',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DB',
+        'dark-surface-variant': '#594141',
+        'dark-on-surface-variant': '#E0BFBF',
+        'dark-outline': '#A7898A',
+        'dark-outline-variant': '#594141',
+        'dark-inverse-surface': '#E6E2DB',
+        'dark-inverse-on-surface': '#31302C',
+        'dark-inverse-primary': '#B02A3E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    #viewport-canvas {
+      touch-action: none;
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    /* Neutral warm-grey photography hangar backdrop */
+    .hangar-backdrop {
+      background: radial-gradient(ellipse at 50% 42%, #E2DDD5 0%, #D5CFC6 52%, #C5BEB4 100%);
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .seat-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .seat-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .seat-scroll::-webkit-scrollbar-thumb {
+      background: #C9C6C0;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-light-surface-dim text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div id="app-root" class="relative min-h-screen w-full overflow-hidden hangar-backdrop flex flex-col lg:flex-row">
+
+    <!-- Main 3D Stage -->
+    <main class="relative flex-1 min-h-screen w-full flex flex-col justify-between overflow-hidden" aria-label="Interactive 3D Airbus A320neo">
+
+      <!-- 3D WebGL Canvas (fills stage) -->
+      <div id="canvas-container" class="absolute inset-0 w-full h-full">
+        <canvas id="viewport-canvas"></canvas>
+      </div>
+
+      <!-- Quiet Top Bar (outside aircraft silhouette) -->
+      <header class="relative z-20 pointer-events-none flex items-center justify-between gap-gutter-md px-gutter-md pt-gutter-md lg:px-gutter-xl lg:pt-gutter-lg">
+        <div class="pointer-events-auto flex flex-col gap-0.5">
+          <div class="inline-flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-light-primary ring-2 ring-accent/40" aria-hidden="true"></span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tracking-wider uppercase">Air India · A320neo</span>
+          </div>
+          <h1 id="main-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+            Choose your seat
+          </h1>
+        </div>
+
+        <!-- Compact Cabin Controls (visible only in cabin mode) -->
+        <div id="cabin-controls" class="pointer-events-auto hidden flex-wrap items-center justify-end gap-gutter-xs sm:gap-gutter-sm">
+          <div class="inline-flex items-center bg-light-surface-container-lowest/95 border border-light-outline-variant rounded-full p-1 shadow-sm" role="group" aria-label="Cabin section">
+            <button id="btn-cabin-business" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="px-3 py-1.5 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Business</span>
+            </button>
+            <button id="btn-cabin-economy" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary border border-accent/40 transition-colors duration-state-change">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Economy</span>
+            </button>
+          </div>
+
+          <div class="inline-flex items-center gap-1 bg-light-surface-container-lowest/95 border border-light-outline-variant rounded-full p-1 shadow-sm">
+            <button id="btn-zoom-in" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Zoom in" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors">
+              <span class="material-symbols-outlined text-[18px]">add</span>
+            </button>
+            <button id="btn-zoom-out" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Zoom out" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors">
+              <span class="material-symbols-outlined text-[18px]">remove</span>
+            </button>
+          </div>
+
+          <button id="btn-full-aircraft" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant hover:border-accent shadow-sm transition-colors">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">flight</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Full aircraft</span>
+          </button>
+
+          <button id="btn-toggle-list" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" aria-expanded="false" aria-controls="accessible-seat-drawer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-light-surface-container-lowest/95 text-light-on-surface border border-light-outline-variant hover:border-accent shadow-sm transition-colors">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">view_list</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Seat list</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Reserved Bottom Area for Quiet Exterior Action (never overlaps aircraft) -->
+      <footer id="exterior-overlay" class="relative z-20 pointer-events-none px-gutter-md pb-gutter-lg lg:px-gutter-xl lg:pb-gutter-xl flex flex-col sm:flex-row items-center sm:items-end justify-between gap-gutter-md">
+        <p data-design-text-token="body-sm" class="pointer-events-auto font-body text-body-sm text-light-on-surface-variant">
+          Drag to orbit · Scroll or pinch to zoom · Illustrative demo
+        </p>
+
+        <button id="btn-explore-cabin" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="pointer-events-auto w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-light-primary text-light-on-primary border border-accent/40 shadow-md hover:bg-crimson-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 active:scale-[0.99] transition-all duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore cabin</span>
+        </button>
+      </footer>
+
+      <!-- Cabin Legend (bottom-left in cabin mode) -->
+      <div id="cabin-legend" class="hidden pointer-events-none absolute left-gutter-md bottom-gutter-md lg:left-gutter-xl lg:bottom-gutter-lg z-10">
+        <div class="pointer-events-auto inline-flex flex-wrap items-center gap-gutter-md bg-light-surface-container-lowest/95 border border-light-outline-variant rounded-full px-gutter-md py-2 shadow-sm">
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm bg-light-primary border border-accent/40" aria-hidden="true"></span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Available</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm bg-crimson-brand ring-2 ring-light-primary" aria-hidden="true"></span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Selected</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm bg-light-surface-dim" aria-hidden="true"></span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Occupied</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Desktop Hover Tooltip -->
+      <div id="seat-tooltip" role="tooltip" class="hidden pointer-events-none fixed z-40 px-3 py-1.5 rounded-full bg-light-inverse-surface text-light-inverse-on-surface border border-accent/50 shadow-md whitespace-nowrap">
+        <span id="seat-tooltip-text" data-design-text-token="body-sm" class="font-body text-body-sm">12A · Window</span>
+      </div>
+
+      <!-- Keyboard-Accessible Seat List Drawer -->
+      <section id="accessible-seat-drawer" aria-label="Keyboard accessible seat list" class="hidden absolute left-gutter-md top-24 bottom-20 z-30 w-80 max-w-[calc(100vw-2rem)] bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg flex flex-col overflow-hidden">
+        <header class="flex items-center justify-between gap-gutter-sm px-gutter-md py-3 border-b border-light-outline-variant bg-light-surface-container-low">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Cabin seats</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Illustrative demo layout</p>
+          </div>
+          <button id="btn-close-list" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close seat list" class="inline-flex items-center justify-center w-8 h-8 rounded-full hover:bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </header>
+        <div id="accessible-seat-list-body" class="flex-1 overflow-y-auto seat-scroll p-gutter-sm space-y-1"></div>
+      </section>
+    </main>
+
+    <!-- Single Compact Seat Details Panel (Desktop Side Panel / Mobile Bottom Sheet) -->
+    <aside id="seat-panel" aria-label="Selected seat details" class="hidden fixed inset-x-0 bottom-0 z-30 lg:static lg:inset-auto lg:w-[340px] lg:shrink-0 bg-light-surface-container-lowest border-t lg:border-t-0 lg:border-l border-light-outline-variant rounded-t-xl lg:rounded-none shadow-lg lg:shadow-none flex flex-col justify-between p-gutter-md pb-gutter-lg lg:p-gutter-lg max-h-[38vh] lg:max-h-none overflow-y-auto">
+      <div class="w-10 h-1 rounded-full bg-light-outline-variant mx-auto mb-gutter-sm lg:hidden" aria-hidden="true"></div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Illustrative demo data</span>
+            <h2 id="panel-seat-summary" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">
+              12A · Window · Economy
+            </h2>
+          </div>
+
+          <button id="btn-close-panel" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Clear seat selection" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-accent transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between bg-light-surface-container-low border border-light-outline-variant/70 rounded-md px-gutter-md py-3">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Example seat fee</span>
+          <span id="panel-seat-fee" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">₹1,200</span>
+        </div>
+
+        <p id="panel-seat-note" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          Aligned with cabin window · Sculpted upholstery with contoured headrest.
+        </p>
+
+        <div id="panel-confirmed-banner" role="status" aria-live="polite" class="hidden items-center gap-gutter-sm rounded-md bg-light-tertiary text-light-on-tertiary px-gutter-md py-2.5">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+          <span id="panel-confirmed-text" data-design-text-token="label-lg" class="font-label text-label-lg">Seat 12A confirmed</span>
+        </div>
+      </div>
+
+      <footer class="pt-gutter-md mt-gutter-md border-t border-light-outline-variant/60">
+        <button id="btn-confirm-seat" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary border border-accent/40 shadow-sm hover:bg-crimson-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change">
+          <span id="btn-confirm-label" data-design-text-token="label-lg" class="font-label text-label-lg">Confirm seat 12A</span>
+        </button>
+      </footer>
+    </aside>
+
+  </div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    // =========================================================================
+    // 1. SINGLE SEAT-DATA SOURCE
+    // =========================================================================
+    const BUSINESS_ROWS = [1, 2, 3];
+    const ECONOMY_ROWS = [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16];
+
+    const OCCUPIED_SET = new Set([
+      '1A', '1F', '2C', '3D',
+      '4B', '4C', '5A', '5E', '6D', '6F', '7B', '8C', '8D',
+      '9A', '9F', '10B', '10E', '11C', '12B', '12D', '13A', '13F',
+      '14C', '14E', '15B', '16D'
+    ]);
+
+    const SEAT_DATA = [];
+    const SEAT_BY_ID = {};
+
+    function computeRowZ(row) {
+      if (row <= 3) {
+        return -11.4 + (row - 1) * 2.35;
+      }
+      return -3.1 + (row - 4) * 1.38;
+    }
+
+    (function buildSeatData() {
+      const bizCols = [
+        { letter: 'A', x: -1.30, pos: 'Window' },
+        { letter: 'C', x: -0.55, pos: 'Aisle' },
+        { letter: 'D', x: 0.55, pos: 'Aisle' },
+        { letter: 'F', x: 1.30, pos: 'Window' }
+      ];
+      BUSINESS_ROWS.forEach((row) => {
+        const z = computeRowZ(row);
+        bizCols.forEach((col) => {
+          const id = `${row}${col.letter}`;
+          const seat = {
+            id, row, letter: col.letter, cabin: 'Business', position: col.pos,
+            fee: col.pos === 'Window' ? 4500 : 3800,
+            feeLabel: col.pos === 'Window' ? '₹4,500' : '₹3,800',
+            occupied: OCCUPIED_SET.has(id), x: col.x, z
+          };
+          SEAT_DATA.push(seat);
+          SEAT_BY_ID[id] = seat;
+        });
+      });
+
+      const ecoCols = [
+        { letter: 'A', x: -1.42, pos: 'Window' },
+        { letter: 'B', x: -0.97, pos: 'Middle' },
+        { letter: 'C', x: -0.52, pos: 'Aisle' },
+        { letter: 'D', x: 0.52, pos: 'Aisle' },
+        { letter: 'E', x: 0.97, pos: 'Middle' },
+        { letter: 'F', x: 1.42, pos: 'Window' }
+      ];
+      ECONOMY_ROWS.forEach((row) => {
+        const z = computeRowZ(row);
+        ecoCols.forEach((col) => {
+          const id = `${row}${col.letter}`;
+          let fee = 0;
+          let feeLabel = 'Complimentary';
+          if (col.pos === 'Window') {
+            fee = row <= 6 ? 1600 : 1200;
+            feeLabel = row <= 6 ? '₹1,600' : '₹1,200';
+          } else if (col.pos === 'Aisle') {
+            fee = row <= 6 ? 1200 : 600;
+            feeLabel = row <= 6 ? '₹1,200' : '₹600';
+          }
+          const seat = {
+            id, row, letter: col.letter, cabin: 'Economy', position: col.pos,
+            fee, feeLabel, occupied: OCCUPIED_SET.has(id), x: col.x, z
+          };
+          SEAT_DATA.push(seat);
+          SEAT_BY_ID[id] = seat;
+        });
+      });
+    })();
+
+    // =========================================================================
+    // 2. APPLICATION STATE
+    // =========================================================================
+    const state = {
+      mode: 'exterior',
+      activeCabin: 'Economy',
+      selectedSeatId: null,
+      confirmedSeatId: null,
+      hoveredSeatId: null,
+      roofOpacity: 1,
+      targetRoofOpacity: 1,
+      cameraAnim: null,
+      listOpen: false
+    };
+
+    // =========================================================================
+    // 3. STUDIO RENDERER, HANGAR ENVIRONMENT MAP & LIGHTING
+    // =========================================================================
+    const container = document.getElementById('canvas-container');
+    const canvas = document.getElementById('viewport-canvas');
+    const scene = new THREE.Scene();
+
+    const camera = new THREE.PerspectiveCamera(
+      34,
+      container.clientWidth / Math.max(1, container.clientHeight),
+      0.1,
+      250
+    );
+
+    const renderer = new THREE.WebGLRenderer({
+      canvas,
+      antialias: true,
+      alpha: true,
+      powerPreference: 'high-performance'
+    });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setSize(container.clientWidth, container.clientHeight, false);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 0.98;
+
+    // Procedural Photography Hangar Softbox Environment Map
+    function buildStudioEnvMap() {
+      const envCanvas = document.createElement('canvas');
+      envCanvas.width = 512;
+      envCanvas.height = 256;
+      const ctx = envCanvas.getContext('2d');
+
+      // Neutral warm-grey hangar gradient (top soft to darker floor)
+      const grad = ctx.createLinearGradient(0, 0, 0, 256);
+      grad.addColorStop(0.0, '#F5F3EE');
+      grad.addColorStop(0.38, '#DEDAD2');
+      grad.addColorStop(0.55, '#B6B0A6');
+      grad.addColorStop(1.0, '#6E6A63');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 512, 256);
+
+      // Broad overhead softbox strip
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(96, 18, 320, 42);
+
+      // Gentle side key softbox
+      ctx.fillStyle = 'rgba(255, 252, 246, 0.75)';
+      ctx.fillRect(40, 78, 90, 55);
+
+      const envTex = new THREE.CanvasTexture(envCanvas);
+      envTex.mapping = THREE.EquirectangularReflectionMapping;
+      envTex.encoding = THREE.sRGBEncoding;
+
+      const pmrem = new THREE.PMREMGenerator(renderer);
+      pmrem.compileEquirectangularShader();
+      const rt = pmrem.fromEquirectangular(envTex);
+      envTex.dispose();
+      pmrem.dispose();
+      return rt.texture;
+    }
+    scene.environment = buildStudioEnvMap();
+
+    // Photography Hangar Lighting
+    const hemiLight = new THREE.HemisphereLight(0xF6F4EF, 0x827D75, 0.78);
+    hemiLight.position.set(0, 35, 0);
+    scene.add(hemiLight);
+
+    // Broad overhead soft light
+    const overheadLight = new THREE.DirectionalLight(0xFFFDF8, 0.85);
+    overheadLight.position.set(6, 36, 8);
+    overheadLight.castShadow = true;
+    overheadLight.shadow.mapSize.width = 2048;
+    overheadLight.shadow.mapSize.height = 2048;
+    overheadLight.shadow.camera.near = 6;
+    overheadLight.shadow.camera.far = 90;
+    const sd = 28;
+    overheadLight.shadow.camera.left = -sd;
+    overheadLight.shadow.camera.right = sd;
+    overheadLight.shadow.camera.top = sd;
+    overheadLight.shadow.camera.bottom = -sd;
+    overheadLight.shadow.bias = -0.0004;
+    scene.add(overheadLight);
+
+    // Gentle side light revealing fuselage curvature
+    const sideLight = new THREE.DirectionalLight(0xFAF7F2, 0.58);
+    sideLight.position.set(-24, 12, -18);
+    scene.add(sideLight);
+
+    // Subtle rim light for tail & wing separation
+    const rimLight = new THREE.DirectionalLight(0xFFFFFF, 0.28);
+    rimLight.position.set(18, 10, 26);
+    scene.add(rimLight);
+
+    // Hangar Floor Soft Shadow Catcher
+    const floorMesh = new THREE.Mesh(
+      new THREE.PlaneGeometry(140, 140),
+      new THREE.ShadowMaterial({ opacity: 0.16 })
+    );
+    floorMesh.rotation.x = -Math.PI / 2;
+    floorMesh.position.y = -3.35;
+    floorMesh.receiveShadow = true;
+    scene.add(floorMesh);
+
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.07;
+    controls.rotateSpeed = 0.72;
+    controls.zoomSpeed = 0.9;
+    controls.panSpeed = 0.75;
+    controls.minDistance = 8;
+    controls.maxDistance = 85;
+    controls.maxPolarAngle = Math.PI * 0.49;
+
+    // =========================================================================
+    // 4. MATERIALS & CURVED LIVERY TEXTURE
+    // =========================================================================
+    const FUSELAGE_RADIUS = 1.98;
+
+    function createFuselageLiveryTexture() {
+      const w = 2048;
+      const h = 1024;
+      const c = document.createElement('canvas');
+      c.width = w;
+      c.height = h;
+      const ctx = c.getContext('2d');
+
+      // Pearl-white painted aluminum base
+      ctx.fillStyle = '#F3F1EC';
+      ctx.fillRect(0, 0, w, h);
+
+      // Subtle fuselage panel seams
+      ctx.strokeStyle = 'rgba(130, 125, 118, 0.16)';
+      ctx.lineWidth = 2;
+      for (let x = 120; x < w; x += 180) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, h);
+        ctx.stroke();
+      }
+
+      // Restrained gold belly & window-belt pinstripe
+      ctx.fillStyle = '#C59B27';
+      ctx.fillRect(0, h * 0.44, w, 6);
+      ctx.fillRect(0, h * 0.56, w, 6);
+
+      // Air India lettering mapped onto both left & right sides of forward fuselage
+      // Cylinder UV: u wraps around circumference, v is along length (0 = aft, 1 = nose)
+      // Wait: CylinderGeometry rotated X by PI/2 puts v=1 at -Z (nose) and v=0 at +Z (aft).
+      // Let's draw upright text by rotating canvas context 90 deg at the two side bands!
+      function drawSideWordmark(uCenter, flip) {
+        ctx.save();
+        ctx.translate(w * uCenter, h * 0.68);
+        ctx.rotate(flip ? Math.PI / 2 : -Math.PI / 2);
+        ctx.fillStyle = '#8C1124';
+        ctx.font = '700 58px "Playfair Display", Georgia, serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('AIR INDIA', 0, 0);
+        ctx.fillStyle = '#C59B27';
+        ctx.fillRect(-155, 34, 310, 4);
+        ctx.restore();
+      }
+      // Left & right side centers in Cylinder UV space
+      drawSideWordmark(0.25, false);
+      drawSideWordmark(0.75, true);
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.encoding = THREE.sRGBEncoding;
+      tex.anisotropy = 8;
+      return tex;
+    }
+
+    const liveryTex = createFuselageLiveryTexture();
+
+    const matPearlFuselage = new THREE.MeshStandardMaterial({
+      map: liveryTex,
+      roughness: 0.24,
+      metalness: 0.16,
+      envMapIntensity: 0.9
+    });
+
+    const matUpperFuselage = new THREE.MeshStandardMaterial({
+      map: liveryTex,
+      roughness: 0.24,
+      metalness: 0.16,
+      envMapIntensity: 0.9,
+      transparent: true,
+      opacity: 1
+    });
+
+    const matPearlWing = new THREE.MeshStandardMaterial({
+      color: 0xECE9E2,
+      roughness: 0.30,
+      metalness: 0.20,
+      envMapIntensity: 0.8
+    });
+
+    // Deep, saturated Air India crimson
+    const matCrimson = new THREE.MeshStandardMaterial({
+      color: 0x8C1124,
+      roughness: 0.28,
+      metalness: 0.15,
+      envMapIntensity: 0.85
+    });
+
+    const matGold = new THREE.MeshStandardMaterial({
+      color: 0xC59B27,
+      roughness: 0.24,
+      metalness: 0.72,
+      envMapIntensity: 1.0
+    });
+
+    // Brushed silver for engine intake lips
+    const matBrushedSilver = new THREE.MeshStandardMaterial({
+      color: 0xD8D6D0,
+      roughness: 0.22,
+      metalness: 0.86,
+      envMapIntensity: 1.15
+    });
+
+    // Dark reflective glazing
+    const matDarkGlass = new THREE.MeshStandardMaterial({
+      color: 0x131820,
+      roughness: 0.08,
+      metalness: 0.25,
+      envMapIntensity: 1.4
+    });
+
+    const matDarkGlassUpper = new THREE.MeshStandardMaterial({
+      color: 0x131820,
+      roughness: 0.08,
+      metalness: 0.25,
+      envMapIntensity: 1.4,
+      transparent: true,
+      opacity: 1
+    });
+
+    const matCabinFloor = new THREE.MeshStandardMaterial({ color: 0xE6DFD2, roughness: 0.88 });
+    const matAisleCarpet = new THREE.MeshStandardMaterial({ color: 0x6E1423, roughness: 0.92 });
+    const matCabinWall = new THREE.MeshStandardMaterial({ color: 0xF2EDE4, roughness: 0.7 });
+
+    function createTextTexture(text, opts = {}) {
+      const w = opts.width || 256;
+      const h = opts.height || 128;
+      const c = document.createElement('canvas');
+      c.width = w;
+      c.height = h;
+      const ctx = c.getContext('2d');
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = opts.color || '#8C1124';
+      ctx.font = opts.font || '700 40px "Red Hat Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(text, w / 2, h / 2);
+      const tex = new THREE.CanvasTexture(c);
+      tex.encoding = THREE.sRGBEncoding;
+      tex.anisotropy = 4;
+      return tex;
+    }
+
+    // =========================================================================
+    // 5. BUILD REALISTIC AIRBUS A320neo 3D MODEL
+    // =========================================================================
+    const aircraftGroup = new THREE.Group();
+    scene.add(aircraftGroup);
+
+    const upperFuselageGroup = new THREE.Group();
+    aircraftGroup.add(upperFuselageGroup);
+
+    const cabinInteriorGroup = new THREE.Group();
+    aircraftGroup.add(cabinInteriorGroup);
+
+    const engineFans = [];
+
+    (function buildFuselageAndEmpennage() {
+      // Lower fuselage (always visible)
+      const lowerShellGeo = new THREE.CylinderGeometry(
+        FUSELAGE_RADIUS, FUSELAGE_RADIUS, 28.5, 48, 1, false,
+        -Math.PI * 0.48, Math.PI * 0.96
+      );
+      const lowerShell = new THREE.Mesh(lowerShellGeo, matPearlFuselage);
+      lowerShell.rotation.x = Math.PI / 2;
+      lowerShell.position.set(0, 0, 0.75);
+      lowerShell.castShadow = true;
+      lowerShell.receiveShadow = true;
+      aircraftGroup.add(lowerShell);
+
+      // Upper fuselage roof (fades away on Explore cabin)
+      const upperShellGeo = new THREE.CylinderGeometry(
+        FUSELAGE_RADIUS, FUSELAGE_RADIUS, 28.5, 48, 1, false,
+        Math.PI * 0.48, Math.PI * 1.04
+      );
+      const upperShell = new THREE.Mesh(upperShellGeo, matUpperFuselage);
+      upperShell.rotation.x = Math.PI / 2;
+      upperShell.position.set(0, 0, 0.75);
+      upperShell.castShadow = true;
+      upperFuselageGroup.add(upperShell);
+
+      // Sculpted A320neo Nose Radome
+      const nosePoints = [];
+      for (let i = 0; i <= 22; i++) {
+        const t = i / 22;
+        const r = FUSELAGE_RADIUS * Math.pow(Math.cos(t * Math.PI * 0.5), 0.74);
+        const y = t * 5.1;
+        nosePoints.push(new THREE.Vector2(Math.max(0.01, r), y));
+      }
+      const noseUpper = new THREE.Mesh(new THREE.LatheGeometry(nosePoints, 48), matUpperFuselage);
+      noseUpper.rotation.x = -Math.PI / 2;
+      noseUpper.position.set(0, 0, -13.5);
+      noseUpper.castShadow = true;
+      upperFuselageGroup.add(noseUpper);
+
+      const noseChin = new THREE.Mesh(
+        new THREE.LatheGeometry(nosePoints, 36, -Math.PI * 0.46, Math.PI * 0.92),
+        matPearlFuselage
+      );
+      noseChin.rotation.x = -Math.PI / 2;
+      noseChin.position.set(0, 0, -13.5);
+      aircraftGroup.add(noseChin);
+
+      // Recognizable 6-Pane Cockpit Glazing
+      const paneAngles = [-0.58, -0.34, -0.11, 0.11, 0.34, 0.58];
+      paneAngles.forEach((ang) => {
+        const paneGeo = new THREE.BoxGeometry(0.36, 0.44, 0.08);
+        const pane = new THREE.Mesh(paneGeo, matDarkGlassUpper);
+        const r = 1.62;
+        pane.position.set(Math.sin(ang) * r, 0.64, -15.08 + Math.abs(ang) * 0.62);
+        pane.rotation.y = -ang * 0.88;
+        pane.rotation.x = -0.36;
+        upperFuselageGroup.add(pane);
+      });
+
+      // Tail Cone (Deep Air India Crimson)
+      const tailPoints = [];
+      for (let i = 0; i <= 18; i++) {
+        const t = i / 18;
+        const r = FUSELAGE_RADIUS * (1 - t * 0.87);
+        const y = t * 6.5;
+        tailPoints.push(new THREE.Vector2(Math.max(0.16, r), y));
+      }
+      const tailCone = new THREE.Mesh(new THREE.LatheGeometry(tailPoints, 44), matCrimson);
+      tailCone.rotation.x = Math.PI / 2;
+      tailCone.position.set(0, 0, 15.0);
+      tailCone.castShadow = true;
+      aircraftGroup.add(tailCone);
+
+      // Vertical Stabilizer (Deep Crimson + Gold Mandala-inspired Accent)
+      const finShape = new THREE.Shape();
+      finShape.moveTo(0, 0);
+      finShape.lineTo(4.7, 0);
+      finShape.lineTo(6.1, 5.5);
+      finShape.lineTo(3.9, 5.5);
+      finShape.lineTo(0, 0.85);
+      finShape.closePath();
+
+      const finGeo = new THREE.ExtrudeGeometry(finShape, {
+        depth: 0.24, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.04, bevelSegments: 2
+      });
+      finGeo.translate(0, 0, -0.12);
+      const finMesh = new THREE.Mesh(finGeo, matCrimson);
+      finMesh.rotation.y = -Math.PI / 2;
+      finMesh.position.set(0, 0.98, 15.1);
+      finMesh.castShadow = true;
+      aircraftGroup.add(finMesh);
+
+      const tailGoldShape = new THREE.Shape();
+      tailGoldShape.moveTo(0.9, 0.6);
+      tailGoldShape.lineTo(1.35, 0.6);
+      tailGoldShape.lineTo(4.5, 5.2);
+      tailGoldShape.lineTo(4.05, 5.2);
+      tailGoldShape.closePath();
+      const tailGoldGeo = new THREE.ExtrudeGeometry(tailGoldShape, { depth: 0.27, bevelEnabled: false });
+      tailGoldGeo.translate(0, 0, -0.135);
+      const tailGoldMesh = new THREE.Mesh(tailGoldGeo, matGold);
+      tailGoldMesh.rotation.y = -Math.PI / 2;
+      tailGoldMesh.position.set(0, 0.98, 15.1);
+      aircraftGroup.add(tailGoldMesh);
+
+      // Horizontal Stabilizers
+      [-1, 1].forEach((side) => {
+        const hShape = new THREE.Shape();
+        hShape.moveTo(0, 0);
+        hShape.lineTo(4.8, 2.3);
+        hShape.lineTo(4.8, 3.3);
+        hShape.lineTo(0, 2.5);
+        hShape.closePath();
+        const hGeo = new THREE.ExtrudeGeometry(hShape, {
+          depth: 0.14, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2
+        });
+        const hStab = new THREE.Mesh(hGeo, matCrimson);
+        hStab.rotation.x = Math.PI / 2;
+        if (side === -1) hStab.scale.x = -1;
+        hStab.position.set(side * 0.45, 0.35, 16.8);
+        hStab.castShadow = true;
+        aircraftGroup.add(hStab);
+      });
+
+      // Recessed Oval Cabin Windows & Scaled Doors
+      const frameMat = new THREE.MeshStandardMaterial({ color: 0xCFCBC2, roughness: 0.4 });
+      const winBezelGeo = new THREE.CylinderGeometry(0.14, 0.14, 0.06, 16);
+      const winGlassGeo = new THREE.CylinderGeometry(0.11, 0.11, 0.07, 16);
+      const doorGeo = new THREE.BoxGeometry(0.05, 1.32, 0.74);
+
+      [-1, 1].forEach((side) => {
+        [-12.8, 14.3].forEach((dz) => {
+          const door = new THREE.Mesh(doorGeo, frameMat);
+          door.position.set(side * (FUSELAGE_RADIUS - 0.01), 0.18, dz);
+          aircraftGroup.add(door);
+        });
+
+        for (let r = 1; r <= 16; r++) {
+          const wz = computeRowZ(r);
+          const bezel = new THREE.Mesh(winBezelGeo, frameMat);
+          bezel.rotation.z = Math.PI / 2;
+          bezel.scale.set(1.25, 1, 0.85);
+          bezel.position.set(side * (FUSELAGE_RADIUS - 0.01), 0.42, wz);
+          aircraftGroup.add(bezel);
+
+          const glass = new THREE.Mesh(winGlassGeo, matDarkGlass);
+          glass.rotation.z = Math.PI / 2;
+          glass.scale.set(1.2, 1, 0.8);
+          glass.position.set(side * (FUSELAGE_RADIUS + 0.005), 0.42, wz);
+          aircraftGroup.add(glass);
+        }
+      });
+    })();
+
+    (function buildWingsSharkletsAndEngines() {
+      [-1, 1].forEach((side) => {
+        const wingGroup = new THREE.Group();
+
+        // Tapered Wing with Visible Airfoil Thickness
+        const wingShape = new THREE.Shape();
+        wingShape.moveTo(0, 0);
+        wingShape.lineTo(5.8, 0);
+        wingShape.lineTo(14.8, 4.7);
+        wingShape.lineTo(14.8, 6.2);
+        wingShape.lineTo(1.1, 4.7);
+        wingShape.closePath();
+
+        const wingGeo = new THREE.ExtrudeGeometry(wingShape, {
+          depth: 0.28, bevelEnabled: true, bevelThickness: 0.05, bevelSize: 0.05, bevelSegments: 3
+        });
+        const wingMesh = new THREE.Mesh(wingGeo, matPearlWing);
+        wingMesh.rotation.x = Math.PI / 2;
+        if (side === -1) wingMesh.scale.x = -1;
+        wingMesh.position.set(side * 1.45, -0.78, -2.0);
+        wingMesh.rotation.z = side * -0.052;
+        wingMesh.castShadow = true;
+        wingMesh.receiveShadow = true;
+        wingGroup.add(wingMesh);
+
+        // Curved A320neo Sharklet
+        const sharkShape = new THREE.Shape();
+        sharkShape.moveTo(0, 0);
+        sharkShape.lineTo(1.35, 0);
+        sharkShape.quadraticCurveTo(1.75, 0.9, 1.85, 1.75);
+        sharkShape.lineTo(1.05, 1.75);
+        sharkShape.quadraticCurveTo(0.55, 0.85, 0, 0.1);
+        sharkShape.closePath();
+
+        const sharkGeo = new THREE.ExtrudeGeometry(sharkShape, {
+          depth: 0.09, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2
+        });
+        const sharklet = new THREE.Mesh(sharkGeo, matCrimson);
+        sharklet.rotation.y = -Math.PI / 2;
+        sharklet.rotation.x = side * 0.24;
+        sharklet.position.set(side * 16.15, 0.0, 2.65);
+        sharklet.castShadow = true;
+        wingGroup.add(sharklet);
+
+        // Under-wing Pylon & LEAP-1A Style Engine Nacelle
+        const engineGroup = new THREE.Group();
+        engineGroup.position.set(side * 5.75, -1.82, -1.35);
+
+        const pylon = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.95, 2.2), matPearlWing);
+        pylon.position.set(0, 0.62, 0.4);
+        engineGroup.add(pylon);
+
+        // Crimson Nacelle
+        const nacelle = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.94, 0.85, 3.3, 36, 1, true),
+          matCrimson
+        );
+        nacelle.rotation.x = Math.PI / 2;
+        nacelle.castShadow = true;
+        engineGroup.add(nacelle);
+
+        // Brushed Silver Intake Lip
+        const lip = new THREE.Mesh(new THREE.TorusGeometry(0.90, 0.08, 16, 36), matBrushedSilver);
+        lip.position.z = -1.65;
+        engineGroup.add(lip);
+
+        // Restrained Gold Nacelle Band
+        const goldBand = new THREE.Mesh(new THREE.TorusGeometry(0.93, 0.028, 10, 36), matGold);
+        goldBand.position.z = -1.2;
+        engineGroup.add(goldBand);
+
+        // Dark Acoustic Inner Barrel
+        const innerCowl = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.86, 0.78, 2.5, 28, 1, true),
+          new THREE.MeshStandardMaterial({ color: 0x1D1F24, side: THREE.BackSide, roughness: 0.65 })
+        );
+        innerCowl.rotation.x = Math.PI / 2;
+        innerCowl.position.z = -0.35;
+        engineGroup.add(innerCowl);
+
+        // Exhaust Cone
+        const nozzle = new THREE.Mesh(new THREE.ConeGeometry(0.56, 1.15, 24), matBrushedSilver);
+        nozzle.rotation.x = Math.PI / 2;
+        nozzle.position.z = 2.0;
+        engineGroup.add(nozzle);
+
+        // Darker Gunmetal Fan Blades + Spinner
+        const fanGroup = new THREE.Group();
+        fanGroup.position.z = -1.28;
+        const spinner = new THREE.Mesh(new THREE.ConeGeometry(0.24, 0.56, 20), matBrushedSilver);
+        spinner.rotation.x = -Math.PI / 2;
+        spinner.position.z = -0.18;
+        fanGroup.add(spinner);
+
+        const bladeGeo = new THREE.BoxGeometry(0.11, 0.76, 0.03);
+        const bladeMat = new THREE.MeshStandardMaterial({ color: 0x2B2F36, roughness: 0.28, metalness: 0.85 });
+        for (let b = 0; b < 18; b++) {
+          const blade = new THREE.Mesh(bladeGeo, bladeMat);
+          const angle = (b / 18) * Math.PI * 2;
+          blade.position.set(Math.cos(angle) * 0.47, Math.sin(angle) * 0.47, 0);
+          blade.rotation.z = angle + Math.PI / 2;
+          blade.rotation.y = 0.4;
+          fanGroup.add(blade);
+        }
+        engineGroup.add(fanGroup);
+        engineFans.push(fanGroup);
+
+        wingGroup.add(engineGroup);
+        aircraftGroup.add(wingGroup);
+      });
+    })();
+
+    // =========================================================================
+    // 6. CABIN INTERIOR & CLICKABLE SEATS
+    // =========================================================================
+    const seatMeshes = [];
+    const seatObjects = {};
+
+    (function buildCabinInterior() {
+      const floor = new THREE.Mesh(new THREE.BoxGeometry(3.46, 0.14, 28.0), matCabinFloor);
+      floor.position.set(0, -0.32, 0.75);
+      floor.receiveShadow = true;
+      cabinInteriorGroup.add(floor);
+
+      const aisle = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.02, 27.6), matAisleCarpet);
+      aisle.position.set(0, -0.24, 0.75);
+      aisle.receiveShadow = true;
+      cabinInteriorGroup.add(aisle);
+
+      [-1, 1].forEach((side) => {
+        const wall = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.72, 27.8), matCabinWall);
+        wall.position.set(side * 1.78, 0.08, 0.75);
+        cabinInteriorGroup.add(wall);
+      });
+
+      // Cabin Dividers
+      [-13.0, -4.8, 14.5].forEach((dz) => {
+        [-1, 1].forEach((side) => {
+          const panel = new THREE.Mesh(new THREE.BoxGeometry(1.36, 0.92, 0.08), matCabinWall);
+          panel.position.set(side * 1.06, 0.2, dz);
+          cabinInteriorGroup.add(panel);
+
+          const trim = new THREE.Mesh(new THREE.BoxGeometry(1.36, 0.04, 0.1), matGold);
+          trim.position.set(side * 1.06, 0.66, dz);
+          cabinInteriorGroup.add(trim);
+        });
+      });
+
+      // Row Numbers
+      for (let r = 1; r <= 16; r++) {
+        const tex = createTextTexture(String(r), {
+          width: 64, height: 64, color: '#FDF9F2', font: '700 32px "Red Hat Mono", monospace'
+        });
+        const mesh = new THREE.Mesh(
+          new THREE.PlaneGeometry(0.32, 0.32),
+          new THREE.MeshBasicMaterial({ map: tex, transparent: true })
+        );
+        mesh.rotation.x = -Math.PI / 2;
+        mesh.position.set(0, -0.215, computeRowZ(r));
+        cabinInteriorGroup.add(mesh);
+      }
+
+      // Seats
+      SEAT_DATA.forEach((seat) => {
+        const isBiz = seat.cabin === 'Business';
+        const seatGroup = new THREE.Group();
+        seatGroup.position.set(seat.x, -0.22, seat.z);
+
+        const cw = isBiz ? 0.54 : 0.37;
+        const cd = isBiz ? 0.58 : 0.44;
+        const ch = isBiz ? 0.16 : 0.13;
+        const bh = isBiz ? 0.68 : 0.56;
+
+        const baseColor = seat.occupied ? 0xABA59B : (isBiz ? 0x7A1626 : 0x6E1423);
+        const cushionMat = new THREE.MeshStandardMaterial({ color: baseColor, roughness: 0.6 });
+        const backMat = new THREE.MeshStandardMaterial({ color: baseColor, roughness: 0.6 });
+
+        const cushion = new THREE.Mesh(new THREE.BoxGeometry(cw, ch, cd), cushionMat);
+        cushion.position.set(0, ch / 2 + 0.04, 0);
+        cushion.castShadow = true;
+        cushion.userData.seatId = seat.id;
+        seatGroup.add(cushion);
+        seatMeshes.push(cushion);
+
+        const back = new THREE.Mesh(new THREE.BoxGeometry(cw, bh, 0.11), backMat);
+        back.position.set(0, ch + bh / 2 - 0.02, cd / 2 - 0.05);
+        back.rotation.x = 0.14;
+        back.castShadow = true;
+        back.userData.seatId = seat.id;
+        seatGroup.add(back);
+        seatMeshes.push(back);
+
+        const headrest = new THREE.Mesh(
+          new THREE.BoxGeometry(cw * 0.78, 0.15, 0.125),
+          new THREE.MeshStandardMaterial({ color: seat.occupied ? 0xCCC7BE : 0xF5EFE6, roughness: 0.75 })
+        );
+        headrest.position.set(0, ch + bh - 0.09, cd / 2 - 0.01);
+        headrest.rotation.x = 0.14;
+        headrest.userData.seatId = seat.id;
+        seatGroup.add(headrest);
+        seatMeshes.push(headrest);
+
+        const armW = isBiz ? 0.08 : 0.045;
+        const armGeo = new THREE.BoxGeometry(armW, isBiz ? 0.22 : 0.16, cd * 0.86);
+        const armMat = new THREE.MeshStandardMaterial({
+          color: isBiz ? 0xC59B27 : 0x453C38,
+          roughness: 0.45,
+          metalness: isBiz ? 0.45 : 0.1
+        });
+        [-1, 1].forEach((side) => {
+          const arm = new THREE.Mesh(armGeo, armMat);
+          arm.position.set(side * (cw / 2 + armW / 2 - 0.01), ch + 0.07, 0.02);
+          seatGroup.add(arm);
+        });
+
+        const letterTex = createTextTexture(seat.id, {
+          width: 128, height: 64,
+          color: seat.occupied ? '#5E5A54' : '#FDF9F2',
+          font: '700 34px "Red Hat Mono", monospace'
+        });
+        const letterPlane = new THREE.Mesh(
+          new THREE.PlaneGeometry(cw * 0.85, cd * 0.45),
+          new THREE.MeshBasicMaterial({ map: letterTex, transparent: true })
+        );
+        letterPlane.rotation.x = -Math.PI / 2;
+        letterPlane.position.set(0, ch + 0.045, -0.02);
+        seatGroup.add(letterPlane);
+
+        if (seat.occupied) {
+          const xTex = createTextTexture('✕', {
+            width: 64, height: 64, color: '#5E5A54', font: '700 38px sans-serif'
+          });
+          const xMesh = new THREE.Mesh(
+            new THREE.PlaneGeometry(0.2, 0.2),
+            new THREE.MeshBasicMaterial({ map: xTex, transparent: true })
+          );
+          xMesh.rotation.x = -Math.PI / 2;
+          xMesh.position.set(0, ch + bh + 0.01, cd / 2 - 0.02);
+          seatGroup.add(xMesh);
+        }
+
+        // Restrained crimson outline for selected seat
+        const outlineGeo = new THREE.BoxGeometry(cw + 0.11, ch + 0.07, cd + 0.11);
+        const outlineMesh = new THREE.LineSegments(
+          new THREE.EdgesGeometry(outlineGeo),
+          new THREE.LineBasicMaterial({ color: 0x9E1B32, linewidth: 2 })
+        );
+        outlineMesh.position.set(0, ch / 2 + 0.05, 0);
+        outlineMesh.visible = false;
+        seatGroup.add(outlineMesh);
+
+        cabinInteriorGroup.add(seatGroup);
+        seatObjects[seat.id] = { cushionMat, backMat, outlineMesh, baseColor };
+      });
+    })();
+
+    // =========================================================================
+    // 7. BOUNDING-FIT CAMERA FOR OPENING VIEW (ALL SCREENS) & CABIN TRANSITION
+    // =========================================================================
+    const AIRCRAFT_TARGET = new THREE.Vector3(0, 0.2, 1.5);
+
+    function getFittedExteriorCamPos() {
+      const aspect = container.clientWidth / Math.max(1, container.clientHeight);
+      // Aircraft span ~ 34m wide (wingtips) x 40m long. Fit comfortably with breathing room.
+      const baseDir = new THREE.Vector3(0.76, 0.38, -0.78).normalize();
+      const dist = aspect < 0.85 ? 64 : (aspect < 1.2 ? 48 : 42);
+      return AIRCRAFT_TARGET.clone().addScaledVector(baseDir, dist);
+    }
+
+    camera.position.copy(getFittedExteriorCamPos());
+    controls.target.copy(AIRCRAFT_TARGET);
+    controls.update();
+
+    function animateCameraTo(targetPos, targetLookAt, durationMs = 850) {
+      state.cameraAnim = {
+        startTime: performance.now(),
+        duration: durationMs,
+        fromPos: camera.position.clone(),
+        toPos: targetPos.clone(),
+        fromTarget: controls.target.clone(),
+        toTarget: targetLookAt.clone()
+      };
+    }
+
+    function enterCabinMode(cabin = 'Economy') {
+      state.mode = 'cabin';
+      state.activeCabin = cabin;
+      state.targetRoofOpacity = 0;
+
+      document.getElementById('exterior-overlay').classList.add('hidden');
+      document.getElementById('cabin-controls').classList.remove('hidden');
+      document.getElementById('cabin-controls').classList.add('flex');
+      document.getElementById('cabin-legend').classList.remove('hidden');
+      updateCabinChips();
+
+      if (cabin === 'Business') {
+        animateCameraTo(new THREE.Vector3(0, 14.5, -5.2), new THREE.Vector3(0, 0, -9.2), 900);
+      } else {
+        animateCameraTo(new THREE.Vector3(0, 22.0, 8.5), new THREE.Vector3(0, 0, 4.5), 900);
+      }
+    }
+
+    function exitToExteriorMode() {
+      state.mode = 'exterior';
+      state.targetRoofOpacity = 1;
+      upperFuselageGroup.visible = true;
+
+      document.getElementById('exterior-overlay').classList.remove('hidden');
+      document.getElementById('cabin-controls').classList.add('hidden');
+      document.getElementById('cabin-controls').classList.remove('flex');
+      document.getElementById('cabin-legend').classList.add('hidden');
+      closeAccessibleList();
+
+      animateCameraTo(getFittedExteriorCamPos(), AIRCRAFT_TARGET, 900);
+    }
+
+    function updateCabinChips() {
+      const btnBiz = document.getElementById('btn-cabin-business');
+      const btnEco = document.getElementById('btn-cabin-economy');
+      const active = ['bg-light-primary', 'text-light-on-primary', 'border', 'border-accent/40'];
+      const idle = ['text-light-on-surface', 'hover:bg-light-surface-container-low'];
+
+      if (state.activeCabin === 'Business') {
+        btnBiz.setAttribute('aria-pressed', 'true');
+        btnEco.setAttribute('aria-pressed', 'false');
+        btnBiz.classList.add(...active); btnBiz.classList.remove(...idle);
+        btnEco.classList.remove(...active); btnEco.classList.add(...idle);
+      } else {
+        btnEco.setAttribute('aria-pressed', 'true');
+        btnBiz.setAttribute('aria-pressed', 'false');
+        btnEco.classList.add(...active); btnEco.classList.remove(...idle);
+        btnBiz.classList.remove(...active); btnBiz.classList.add(...idle);
+      }
+    }
+
+    function zoomCamera(factor) {
+      const dir = new THREE.Vector3().subVectors(camera.position, controls.target);
+      dir.setLength(THREE.MathUtils.clamp(dir.length() * factor, 6.5, 72));
+      animateCameraTo(new THREE.Vector3().addVectors(controls.target, dir), controls.target, 320);
+    }
+
+    // =========================================================================
+    // 8. SEAT SELECTION, TOOLTIP & ACCESSIBLE LIST
+    // =========================================================================
+    const panel = document.getElementById('seat-panel');
+    const panelSummary = document.getElementById('panel-seat-summary');
+    const panelFee = document.getElementById('panel-seat-fee');
+    const panelNote = document.getElementById('panel-seat-note');
+    const btnConfirm = document.getElementById('btn-confirm-seat');
+    const btnConfirmLabel = document.getElementById('btn-confirm-label');
+    const confirmedBanner = document.getElementById('panel-confirmed-banner');
+    const confirmedText = document.getElementById('panel-confirmed-text');
+
+    function updateSeatVisuals() {
+      SEAT_DATA.forEach((seat) => {
+        const obj = seatObjects[seat.id];
+        if (!obj) return;
+        const isSelected = state.selectedSeatId === seat.id;
+        const isHovered = state.hoveredSeatId === seat.id && !seat.occupied;
+
+        if (isSelected) {
+          obj.cushionMat.color.setHex(0x9E1B32);
+          obj.backMat.color.setHex(0x9E1B32);
+          obj.outlineMesh.visible = true;
+        } else if (isHovered) {
+          obj.cushionMat.color.setHex(0xB02A3E);
+          obj.backMat.color.setHex(0xB02A3E);
+          obj.outlineMesh.visible = false;
+        } else {
+          obj.cushionMat.color.setHex(obj.baseColor);
+          obj.backMat.color.setHex(obj.baseColor);
+          obj.outlineMesh.visible = false;
+        }
+      });
+    }
+
+    function selectSeat(seatId, shouldFocus = false) {
+      const seat = SEAT_BY_ID[seatId];
+      if (!seat || seat.occupied) return;
+
+      state.selectedSeatId = seatId;
+      state.activeCabin = seat.cabin;
+      updateCabinChips();
+      updateSeatVisuals();
+      syncAccessibleListSelection();
+
+      panelSummary.textContent = `${seat.id} · ${seat.position} · ${seat.cabin}`;
+      panelFee.textContent = seat.feeLabel;
+      panelNote.textContent = seat.cabin === 'Business'
+        ? `${seat.position} suite with wider cushion and gold-trimmed armrests.`
+        : `${seat.position} seat with sculpted upholstery and contoured headrest.`;
+      btnConfirmLabel.textContent = `Confirm seat ${seat.id}`;
+
+      if (state.confirmedSeatId === seat.id) {
+        confirmedText.textContent = `Seat ${seat.id} confirmed`;
+        confirmedBanner.classList.remove('hidden');
+        confirmedBanner.classList.add('flex');
+      } else {
+        confirmedBanner.classList.add('hidden');
+        confirmedBanner.classList.remove('flex');
+      }
+
+      panel.classList.remove('hidden');
+      panel.classList.add('flex');
+
+      // On mobile, shift camera target slightly aft so the selected row stays visible above the bottom sheet
+      if (shouldFocus || window.innerWidth < 1024) {
+        const isMobile = window.innerWidth < 1024;
+        animateCameraTo(
+          new THREE.Vector3(seat.x * 0.3, isMobile ? 12.2 : 10.5, seat.z + (isMobile ? 2.9 : 1.8)),
+          new THREE.Vector3(0, 0, seat.z + (isMobile ? 1.4 : 0)),
+          550
+        );
+      }
+    }
+
+    function clearSeatSelection() {
+      state.selectedSeatId = null;
+      updateSeatVisuals();
+      syncAccessibleListSelection();
+      panel.classList.add('hidden');
+      panel.classList.remove('flex');
+    }
+
+    const listBody = document.getElementById('accessible-seat-list-body');
+    const listDrawer = document.getElementById('accessible-seat-drawer');
+    const btnToggleList = document.getElementById('btn-toggle-list');
+
+    (function buildAccessibleSeatList() {
+      ['Business', 'Economy'].forEach((cabinName) => {
+        const heading = document.createElement('div');
+        heading.className = 'px-2 pt-2 pb-1 text-body-sm font-body text-light-primary uppercase tracking-wider';
+        heading.textContent = cabinName;
+        listBody.appendChild(heading);
+
+        SEAT_DATA.filter((s) => s.cabin === cabinName).forEach((seat) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.dataset.seatBtn = seat.id;
+          btn.disabled = seat.occupied;
+          btn.setAttribute('aria-label', `Seat ${seat.id}, ${seat.cabin}, ${seat.position}, ${seat.occupied ? 'Occupied' : seat.feeLabel}`);
+          btn.className = seat.occupied
+            ? 'w-full flex items-center justify-between px-3 py-2 rounded text-body-sm text-light-on-surface-variant/60 bg-light-surface-container-low cursor-not-allowed'
+            : 'w-full flex items-center justify-between px-3 py-2 rounded text-body-sm text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors';
+          btn.innerHTML = `<span class="font-mono tabular-nums">${seat.id} · ${seat.position}</span><span class="font-mono tabular-nums">${seat.occupied ? 'Occupied' : seat.feeLabel}</span>`;
+          btn.addEventListener('click', () => {
+            if (state.mode === 'exterior') enterCabinMode(seat.cabin);
+            selectSeat(seat.id, true);
+          });
+          listBody.appendChild(btn);
+        });
+      });
+    })();
+
+    function syncAccessibleListSelection() {
+      listBody.querySelectorAll('button[data-seat-btn]').forEach((btn) => {
+        const id = btn.dataset.seatBtn;
+        const seat = SEAT_BY_ID[id];
+        if (!seat || seat.occupied) return;
+        if (id === state.selectedSeatId) {
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+          btn.classList.remove('text-light-on-surface', 'hover:bg-light-surface-container-low');
+        } else {
+          btn.classList.remove('bg-light-primary', 'text-light-on-primary');
+          btn.classList.add('text-light-on-surface', 'hover:bg-light-surface-container-low');
+        }
+      });
+    }
+
+    function openAccessibleList() {
+      state.listOpen = true;
+      listDrawer.classList.remove('hidden');
+      btnToggleList.setAttribute('aria-expanded', 'true');
+    }
+
+    function closeAccessibleList() {
+      state.listOpen = false;
+      listDrawer.classList.add('hidden');
+      btnToggleList.setAttribute('aria-expanded', 'false');
+    }
+
+    // Raycasting & Drag-vs-Tap
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    const tooltip = document.getElementById('seat-tooltip');
+    const tooltipText = document.getElementById('seat-tooltip-text');
+    let pointerDownPos = null;
+
+    function pickSeat(clientX, clientY) {
+      if (state.mode !== 'cabin') return null;
+      const rect = renderer.domElement.getBoundingClientRect();
+      pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+      pointer.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+      const hits = raycaster.intersectObjects(seatMeshes, false);
+      return hits.length > 0 && hits[0].object.userData.seatId ? hits[0].object.userData.seatId : null;
+    }
+
+    renderer.domElement.addEventListener('pointerdown', (e) => {
+      pointerDownPos = { x: e.clientX, y: e.clientY };
+    });
+
+    renderer.domElement.addEventListener('pointermove', (e) => {
+      if (state.mode !== 'cabin' || e.pointerType === 'touch') {
+        tooltip.classList.add('hidden');
+        return;
+      }
+      const hitId = pickSeat(e.clientX, e.clientY);
+      if (hitId) {
+        const seat = SEAT_BY_ID[hitId];
+        state.hoveredSeatId = hitId;
+        renderer.domElement.style.cursor = seat.occupied ? 'not-allowed' : 'pointer';
+        tooltipText.textContent = seat.occupied ? `${seat.id} · Occupied` : `${seat.id} · ${seat.position}`;
+        tooltip.style.left = `${e.clientX + 14}px`;
+        tooltip.style.top = `${e.clientY - 12}px`;
+        tooltip.classList.remove('hidden');
+        updateSeatVisuals();
+      } else {
+        if (state.hoveredSeatId !== null) {
+          state.hoveredSeatId = null;
+          updateSeatVisuals();
+        }
+        renderer.domElement.style.cursor = 'grab';
+        tooltip.classList.add('hidden');
+      }
+    });
+
+    renderer.domElement.addEventListener('pointerup', (e) => {
+      if (!pointerDownPos) return;
+      const dist = Math.hypot(e.clientX - pointerDownPos.x, e.clientY - pointerDownPos.y);
+      pointerDownPos = null;
+      if (dist <= 6 && state.mode === 'cabin') {
+        const hitId = pickSeat(e.clientX, e.clientY);
+        if (hitId) selectSeat(hitId, false);
+      }
+    });
+
+    renderer.domElement.addEventListener('pointerleave', () => {
+      tooltip.classList.add('hidden');
+      state.hoveredSeatId = null;
+      updateSeatVisuals();
+    });
+
+    // UI Listeners
+    document.getElementById('btn-explore-cabin').addEventListener('click', () => enterCabinMode('Economy'));
+    document.getElementById('btn-cabin-business').addEventListener('click', () => enterCabinMode('Business'));
+    document.getElementById('btn-cabin-economy').addEventListener('click', () => enterCabinMode('Economy'));
+    document.getElementById('btn-full-aircraft').addEventListener('click', exitToExteriorMode);
+    document.getElementById('btn-zoom-in').addEventListener('click', () => zoomCamera(0.76));
+    document.getElementById('btn-zoom-out').addEventListener('click', () => zoomCamera(1.3));
+    btnToggleList.addEventListener('click', () => (state.listOpen ? closeAccessibleList() : openAccessibleList()));
+    document.getElementById('btn-close-list').addEventListener('click', closeAccessibleList);
+    document.getElementById('btn-close-panel').addEventListener('click', clearSeatSelection);
+
+    btnConfirm.addEventListener('click', () => {
+      if (!state.selectedSeatId) return;
+      state.confirmedSeatId = state.selectedSeatId;
+      confirmedText.textContent = `Seat ${state.confirmedSeatId} confirmed`;
+      confirmedBanner.classList.remove('hidden');
+      confirmedBanner.classList.add('flex');
+    });
+
+    window.addEventListener('resize', () => {
+      const w = container.clientWidth;
+      const h = Math.max(1, container.clientHeight);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      renderer.setSize(w, h, false);
+      if (state.mode === 'exterior' && !state.cameraAnim) {
+        camera.position.copy(getFittedExteriorCamPos());
+      }
+    });
+
+    function easeInOutCubic(t) {
+      return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    }
+
+    function animate() {
+      requestAnimationFrame(animate);
+
+      for (let i = 0; i < engineFans.length; i++) {
+        engineFans[i].rotation.z += 0.045;
+      }
+
+      if (Math.abs(state.roofOpacity - state.targetRoofOpacity) > 0.01) {
+        state.roofOpacity += (state.targetRoofOpacity - state.roofOpacity) * 0.1;
+        matUpperFuselage.opacity = state.roofOpacity;
+        matDarkGlassUpper.opacity = state.roofOpacity;
+        upperFuselageGroup.visible = state.roofOpacity > 0.03;
+      } else {
+        state.roofOpacity = state.targetRoofOpacity;
+        upperFuselageGroup.visible = state.roofOpacity > 0.03;
+      }
+
+      if (state.cameraAnim) {
+        const rawT = Math.min(1, (performance.now() - state.cameraAnim.startTime) / state.cameraAnim.duration);
+        const t = easeInOutCubic(rawT);
+        camera.position.lerpVectors(state.cameraAnim.fromPos, state.cameraAnim.toPos, t);
+        controls.target.lerpVectors(state.cameraAnim.fromTarget, state.cameraAnim.toTarget, t);
+        if (rawT >= 1) state.cameraAnim = null;
+      }
+
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+  })();
+  </script>
+
+
+</body></html>
